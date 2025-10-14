@@ -50,7 +50,7 @@ export default function Home() {
       <div>
         <Image src="/images/invertedslash.png" alt="Food" width={62} height={16} className="absolute top-[33%] left-[50%] transform -translate-x-1/2 -translate-y-1/2 "
         />
-        <Image src="/images/streak.png" alt="Food" width={629} height={202} className="absolute top-[70%] left-[45%] transform -translate-x-1/2 -translate-y-1/2 "
+        <Image src="/images/streak.png" alt="Food" width={529} height={202} className="absolute top-[70%] left-[45%] transform -translate-x-1/2 -translate-y-1/2 "
         />
         <Image src="/images/star1.png" alt="Food" width={22} height={30} className="absolute top-[40%] left-[45%] transform -translate-x-1/2 -translate-y-1/2 "
         />
