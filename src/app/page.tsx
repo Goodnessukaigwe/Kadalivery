@@ -48,20 +48,26 @@ export default function Home() {
       </main>
       {/* images */}
       <div>
-        <Image src="/images/streak.png" alt="Food" width={629} height={402} className="absolute top-[80%] left-[40%] transform -translate-x-1/2 -translate-y-1/2 "
+        <Image src="/images/invertedslash.png" alt="Food" width={62} height={16} className="absolute top-[33%] left-[50%] transform -translate-x-1/2 -translate-y-1/2 "
         />
-        <Image src="/images/star1.png" alt="Food" width={22} height={30} className="absolute top-[50%] left-[40%] transform -translate-x-1/2 -translate-y-1/2 "
+        <Image src="/images/streak.png" alt="Food" width={629} height={202} className="absolute top-[70%] left-[45%] transform -translate-x-1/2 -translate-y-1/2 "
         />
-        <Image src="/images/arrow.png" alt="Food" width={130} height={100} className="absolute top-[70%] left-[15%] transform -translate-x-1/2 -translate-y-1/2 "
+        <Image src="/images/star1.png" alt="Food" width={22} height={30} className="absolute top-[40%] left-[45%] transform -translate-x-1/2 -translate-y-1/2 "
         />
-        <Image src="/images/Vegies.png" alt="Food" width={117.45} height={146.17} className="absolute top-[80%] left-[65%] transform -translate-x-1/2 -translate-y-1/2 "
+        <Image src="/images/arrow.png" alt="Food" width={100} height={80} className="absolute top-[65%] left-[15%] transform -translate-x-1/2 -translate-y-1/2 "
         />
-        <Image src="/images/Pizza.png" alt="Food" width={103} height={113} className="absolute top-[80%] left-[75%] transform -translate-x-1/2 -translate-y-1/2 "
+        <Image src="/images/Vegies.png" alt="Food" width={127.45} height={166.17} className="absolute top-[70%] left-[75%] transform -translate-x-1/2 -translate-y-1/2 "
         />
-        <Image src="/images/star2.png" alt="Food" width={26} height={35} className="absolute top-[80%] left-[85%] transform -translate-x-1/2 -translate-y-1/2 "
+        <Image src="/images/Pizza.png" alt="Food" width={103} height={113} className="absolute top-[70%] left-[85%] transform -translate-x-1/2 -translate-y-1/2 "
+        />
+        <Image src="/images/star2.png" alt="Food" width={26} height={35} className="absolute top-[80%] left-[80%] transform -translate-x-1/2 -translate-y-1/2 "
+        />
+        <Image src="/images/slash.png" alt="Food" width={144} height={21} className="absolute top-[97%] left-[80%] transform -translate-x-1/2 -translate-y-1/2 "
+        />
+        <Image src="/images/star3.png" alt="Food" width={31} height={29} className="absolute top-[95%] left-[83%] transform -translate-x-1/2 -translate-y-1/2 "
         />
       </div>
-      <footer className="absolute flex flex-col bottom-0 mb-8 right-0 mr-15">
+      <footer className="absolute flex flex-col bottom-0 mb-8 right-0 mr-55">
         <p>Enjoy our fast delivery<br />
          service to your favorite <br />
          meal</p>
