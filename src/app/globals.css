@@ -3,19 +3,16 @@
 :root {
   --background: #ffffff;
   --foreground: #171717;
-}
-
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --color-background: #ffffff;
+  --color-foreground: #171717;
 }
 
 @media (prefers-color-scheme: dark) {
   :root {
     --background: #0a0a0a;
     --foreground: #ededed;
+    --color-background: #0a0a0a;
+    --color-foreground: #ededed;
   }
 }
 
@@ -23,5 +20,57 @@ body {
   background:#ffffff;
   color: black;
   font-family: Preahvihear, Helvetica, sans-serif;
-  padding: 20px 50px;
+  padding: 0;
+  margin: 0;
+  overflow-x: hidden;
 }
+
+/* Auto-scale wrapper */
+.scale-wrapper {
+  width: 100vw;
+  min-height: 100vh;
+  position: relative;
+  overflow-y: auto;
+  overflow-x: hidden;
+}
+
+.scale-wrapper > * {
+  transform-origin: top left;
+  transform: scale(var(--scale));
+  width: 1920px;
+  min-height: 1080px;
+  position: relative;
+}
+
+@media screen {
+  :root {
+    --scale: min(calc(100vw / 1920), calc(100vh / 1080));
+  }
+}
+
+.register-bg {
+  background-image: url("/registration_Background.svg");
+  background-repeat: no-repeat;
+  background-size: 100% 100%;
+  background-position: center;
+}
+
+/* .register-left {
+  background-color: #e6bd8c;
+  clip-path: polygon(0 0, 68% 0, 90% 100%, 0% 100%);
+}
+
+@media (max-width: 1024px) {
+  .register-left {
+    clip-path: none;
+    border-bottom-right-radius: 48px;
+    border-bottom-left-radius: 48px;
+  }
+}
+
+.register-dot {
+  position: absolute;
+  border-radius: 9999px;
+  background-color: #f5e5cb;
+  opacity: 0.9;
+} */
